@@ -1,7 +1,8 @@
 # Protokol evaluasi Tim 31
 
-Status dokumen adalah draf untuk diajukan ke pembimbing lewat pull request. Data primer
-yang diajukan harus diperiksa dan catatan sesi diperbarui sebelum protokol dibekukan.
+Protokol diajukan melalui [PR #9](https://github.com/LaboNapitupulu/31_DeepLearning/pull/9)
+dan sudah masuk ke `main`. Dokumen masih berstatus draf. Verifikasi partisipan
+pada foto pelengkap dan konfirmasi pembimbing diperlukan sebelum protokol dibekukan.
 
 | Butir | Ketentuan |
 |---|---|
@@ -10,7 +11,7 @@ yang diajukan harus diperiksa dan catatan sesi diperbarui sebelum protokol dibek
 | Pencocokan | Setiap JPEG memiliki satu anotasi. Waktu pengambilannya diperiksa terhadap indeks kamera. Pemrosesan rekaman mentah memakai jendela `t_mulai_host + 1 ≤ t_host < t_selesai_host` dan label rancangan. |
 | Praproses | Koreksi orientasi EXIF, konversi RGB, ubah ukuran menjadi 224×224 dengan interpolasi bilinear. Pemuat mengembalikan array uint8 NHWC. |
 | Unit pembagian | G1–G4. Peserta dalam satu kelompok harus unik antargrup. Semua citra suatu kelompok berada pada satu bagian. |
-| Split beku | Gunakan `src.common.split.indeks` pada **daftar kelompok**, seed 2026. G2/G3 untuk latih, G1 untuk validasi, G4 untuk uji. |
+| Split yang dipakai | Gunakan `src.common.split.indeks` pada **daftar kelompok**, seed 2026. G2/G3 untuk latih, G1 untuk validasi, G4 untuk uji. |
 | Normalisasi | Model jaringan menghitung rerata dan simpangan baku kanal dari data latih. |
 | Metrik | Akurasi dan MAE dalam satuan orang. Macro-F1 dicatat oleh evaluator starter. |
 | Sprint 1 | Validasi dengan seed 1 pada data primer untuk setiap jalur dan pembanding. |
@@ -29,3 +30,23 @@ kelompok tersebut. Distribusi kelas dan selisih dari target tercatat di
 `data/CATATAN-SESI.md`. Pada jalur rekaman mentah, kondisi yang terganggu
 dapat dikeluarkan lewat `--keluarkan` dengan nomor pasangan, nomor kondisi,
 dan alasan.
+
+## Hasil uji pemisahan kelompok
+
+Simulasi sintetis tim mencatat 160 kondisi dengan 40 kondisi per kelompok.
+Bingkai pada detik 0,5 dibuang. Dua bingkai pada detik 2 dan 2,5 dipakai dari
+setiap kondisi. Hasil simulasi dapat diperiksa pada
+[log runner simulasi](../../sprint/08_integrasi/simulasi.md).
+
+| Bagian | ID kelompok | Citra sintetis | Citra primer |
+|---|---|---:|---:|
+| Latih | G2, G3 | 160 | 80 |
+| Validasi | G1 | 80 | 40 |
+| Uji | G4 | 80 | 40 |
+
+Ketiga pasangan split memiliki irisan ID kelompok kosong. Pada dataset
+primer, 160 indeks muncul tepat sekali dan label di NPZ sesuai dengan
+provenance per citra. Jalankan `python -B sprint/10_rekaman-demo/periksa_data.py`
+dari akar repo dengan paket primer untuk memeriksa bentuk data, ID kelompok,
+dan hash. Uji ini memeriksa ID kelompok alokasi. Identitas partisipan pada
+18 foto pelengkap belum terkonfirmasi terhadap lembar sesi.
