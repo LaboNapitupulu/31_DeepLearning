@@ -1,0 +1,9 @@
+sprint/09_gladi-rencana/README.md
+sprint/09_gladi-rencana/berkas.txt
+sprint/09_gladi-rencana/hasil-simulasi.md
+sprint/09_gladi-rencana/laporan-alternatif.md
+sprint/09_gladi-rencana/audit_kesiapan.py
+sprint/09_gladi-rencana/bukti/hasil-audit.json
+sprint/09_gladi-rencana/bukti/temuan-per-citra.csv
+sprint/09_gladi-rencana/bukti/pemeriksaan-visual.csv
+sprint/09_gladi-rencana/bukti/sesi-sintetis-tim31.zip

@@ -1,0 +1,2041 @@
+{
+  "tanggal": "2026-12-04",
+  "jenis": "pemeriksaan_alternatif_retrospektif",
+  "simulasi_dijalankan_ulang": false,
+  "model_dilatih_atau_dievaluasi": false,
+  "gladi_langsung_dilakukan": false,
+  "simulasi_resmi_meja_dilakukan": false,
+  "penyerahan_langsung_ke_ridwan_dikonfirmasi": false,
+  "sintetis": {
+    "sha256_zip": "2732e4066059c45b1feb75f4ba6d8e220beb12d7afec51d37e8fdbeb347b3a73",
+    "kondisi": 160,
+    "per_kelompok": {
+      "G1": 40,
+      "G2": 40,
+      "G3": 40,
+      "G4": 40
+    },
+    "frame_sumber": 480,
+    "frame_setelah_pemotongan": 320
+  },
+  "primer": {
+    "data_hash": "ae9811140ba30965a9d7c5e94fabd85d",
+    "citra": 160,
+    "per_kelompok": {
+      "G3": 40,
+      "G2": 40,
+      "G4": 40,
+      "G1": 40
+    },
+    "jumlah_berbeda_dari_slot_rancangan": 20,
+    "foto_luar_blok": 18,
+    "foto_dalam_jendela_slot_setelah_1_detik": 6
+  },
+  "semua_pemeriksaan_integritas_lulus": true,
+  "jumlah_pemeriksaan_integritas": 499,
+  "pemeriksaan_integritas": [
+    {
+      "butir": "Arsip tidak rusak",
+      "lulus": true
+    },
+    {
+      "butir": "Nama berkas arsip relatif dan aman",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: 160 kondisi dan 40 per kelompok",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: nomor kondisi unik",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: G1 10 kombinasi x 4 ulangan",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: G2 10 kombinasi x 4 ulangan",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: G3 10 kombinasi x 4 ulangan",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: G4 10 kombinasi x 4 ulangan",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: 480 nama frame unik",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: seluruh JPEG dapat dibaca",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 1 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 2 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 3 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 4 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 5 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 6 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 7 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 8 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 9 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 10 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 11 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 12 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 13 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 14 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 15 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 16 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 17 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 18 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 19 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 20 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 21 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 22 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 23 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 24 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 25 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 26 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 27 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 28 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 29 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 30 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 31 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 32 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 33 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 34 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 35 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 36 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 37 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 38 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 39 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 40 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 41 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 42 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 43 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 44 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 45 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 46 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 47 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 48 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 49 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 50 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 51 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 52 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 53 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 54 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 55 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 56 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 57 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 58 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 59 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 60 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 61 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 62 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 63 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 64 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 65 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 66 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 67 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 68 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 69 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 70 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 71 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 72 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 73 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 74 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 75 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 76 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 77 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 78 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 79 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 80 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 81 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 82 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 83 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 84 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 85 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 86 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 87 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 88 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 89 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 90 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 91 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 92 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 93 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 94 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 95 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 96 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 97 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 98 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 99 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 100 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 101 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 102 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 103 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 104 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 105 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 106 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 107 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 108 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 109 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 110 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 111 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 112 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 113 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 114 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 115 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 116 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 117 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 118 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 119 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 120 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 121 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 122 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 123 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 124 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 125 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 126 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 127 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 128 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 129 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 130 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 131 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 132 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 133 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 134 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 135 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 136 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 137 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 138 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 139 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 140 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 141 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 142 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 143 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 144 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 145 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 146 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 147 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 148 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 149 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 150 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 151 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 152 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 153 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 154 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 155 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 156 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 157 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 158 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 159 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: kondisi 160 menyisakan 2 frame",
+      "lulus": true
+    },
+    {
+      "butir": "Sintetis: pemotongan menyisakan 320 frame unik",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: 160 JPEG, anotasi, indeks dan provenance berpasangan",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000001.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000001.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000002.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000002.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000003.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000003.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000004.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000004.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000005.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000005.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000006.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000006.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000007.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000007.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000008.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000008.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000009.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000009.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000010.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000010.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000011.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000011.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000012.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000012.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000013.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000013.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000014.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000014.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000015.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000015.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000016.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000016.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000017.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000017.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000018.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000018.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000019.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000019.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000020.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000020.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000021.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000021.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000022.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000022.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000023.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000023.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000024.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000024.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000025.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000025.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000026.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000026.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000027.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000027.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000028.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000028.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000029.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000029.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000030.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000030.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000031.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000031.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000032.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000032.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000033.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000033.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000034.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000034.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000035.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000035.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000036.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000036.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000037.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000037.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000038.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000038.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000039.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000039.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000040.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000040.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000041.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000041.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000042.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000042.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000043.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000043.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000044.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000044.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000045.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000045.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000046.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000046.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000047.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000047.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000048.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000048.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000049.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000049.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000050.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000050.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000051.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000051.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000052.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000052.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000053.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000053.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000054.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000054.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000055.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000055.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000056.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000056.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000057.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000057.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000058.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000058.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000059.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000059.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000060.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000060.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000061.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000061.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000062.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000062.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000063.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000063.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000064.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000064.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000065.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000065.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000066.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000066.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000067.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000067.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000068.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000068.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000069.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000069.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000070.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000070.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000071.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000071.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000072.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000072.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000073.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000073.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000074.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000074.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000075.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000075.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000076.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000076.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000077.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000077.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000078.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000078.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000079.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000079.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000080.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000080.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000081.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000081.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000082.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000082.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000083.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000083.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000084.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000084.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000085.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000085.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000086.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000086.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000087.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000087.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000088.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000088.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000089.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000089.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000090.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000090.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000091.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000091.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000092.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000092.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000093.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000093.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000094.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000094.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000095.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000095.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000096.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000096.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000097.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000097.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000098.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000098.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000099.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000099.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000100.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000100.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000101.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000101.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000102.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000102.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000103.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000103.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000104.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000104.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000105.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000105.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000106.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000106.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000107.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000107.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000108.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000108.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000109.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000109.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000110.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000110.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000111.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000111.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000112.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000112.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000113.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000113.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000114.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000114.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000115.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000115.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000116.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000116.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000117.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000117.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000118.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000118.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000119.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000119.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000120.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000120.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000121.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000121.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000122.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000122.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000123.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000123.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000124.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000124.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000125.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000125.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000126.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000126.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000127.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000127.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000128.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000128.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000129.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000129.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000130.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000130.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000131.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000131.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000132.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000132.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000133.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000133.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000134.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000134.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000135.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000135.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000136.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000136.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000137.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000137.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000138.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000138.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000139.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000139.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000140.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000140.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000141.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000141.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000142.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000142.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000143.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000143.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000144.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000144.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000145.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000145.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000146.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000146.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000147.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000147.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000148.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000148.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000149.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000149.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000150.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000150.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000151.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000151.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000152.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000152.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000153.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000153.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000154.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000154.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000155.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000155.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000156.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000156.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000157.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000157.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000158.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000158.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000159.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000159.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: SHA-256 f000160.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: timestamp dan label f000160.jpg",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: sidik CSV cocok provenance",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: 40 citra per kelompok alokasi",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: label NPZ sesuai urutan provenance",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: split 80/40/40 mencakup setiap indeks sekali",
+      "lulus": true
+    },
+    {
+      "butir": "Primer: ID kelompok alokasi tidak melintasi split",
+      "lulus": true
+    },
+    {
+      "butir": "MANIFEST: lokasi berada di data/: data/okupansi/dataset.npz",
+      "lulus": true
+    },
+    {
+      "butir": "MANIFEST: lokasi berada di data/: data/okupansi/provenance.json",
+      "lulus": true
+    }
+  ],
+  "batasan": [
+    "Ini pemeriksaan data yang sudah direkam, bukan gladi sebelum slot.",
+    "Waktu perpindahan dan kesiapan bahan saat slot tidak dapat dibuktikan dari audit ini.",
+    "Keberadaan paket di repo bersama tidak membuktikan Ridwan sudah mengunduh atau menerima.",
+    "Label visual asli dipertahankan; sosok parsial di tepi memerlukan aturan area okupansi dan peninjauan tim.",
+    "18 foto luar blok tidak membuktikan identitas partisipan terpisah."
+  ]
+}
