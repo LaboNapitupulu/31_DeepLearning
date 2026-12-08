@@ -1,0 +1,37 @@
+{
+  "tanggal": "2026-12-08",
+  "commit_base": "8239dad4c5b29fd8bff3c7a7f2d0bc593fff286d",
+  "data_hash": "9c461b24b6bed7c90d7f8430f6fb20af",
+  "hash_acuan": "29e0f18e89b65cbb209ee2dae782784d",
+  "hash_acuan_cocok": false,
+  "run_diperiksa": [
+    "results/123450037/sprint2/A1/seed_1/metrics.json",
+    "results/123450037/sprint2/final/loo_G1/seed_1/metrics.json",
+    "results/123450037/sprint2/final/loo_G2/seed_1/metrics.json",
+    "results/123450037/sprint2/final/loo_G3/seed_1/metrics.json",
+    "results/123450037/sprint2/final/seed_1/metrics.json",
+    "results/123450037/sprint2/final/seed_2/metrics.json",
+    "results/123450037/sprint2/final/seed_3/metrics.json",
+    "results/123450037/sprint2/G0/seed_1/metrics.json",
+    "results/123450037/sprint2/G1/seed_1/metrics.json"
+  ],
+  "n_run": 9,
+  "n_test": 0,
+  "metrik_dan_ringkasan_valid": true,
+  "promosi_artefak_cocok": true,
+  "onnx_cocok_36_validasi": true,
+  "contoh_validasi_sesuai": true,
+  "artefak": {
+    "berkas": "purwarupa/model.onnx",
+    "bytes": 3729203,
+    "sha256": "747dd61507d09cab7781a2e8a3c7b0e533610dd6f5ec3bf3393bba3a7aad7c05"
+  },
+  "sha256_kode": {
+    "models/123450037/sprint2.py": "95182ec8c7fa07ece271fde086fd505dd41f6ef9ec359ce91aca977a02e500e5",
+    "src/protokol/sprint2.py": "8ee5295080d0a049872ac74e6e5cd67ac5ba5d2b29162bf82c1cab60d38892a2",
+    "src/latih_sprint2.py": "419265e58b3f979a16b51d93b9690eb7fadb704342c3d232082fb37f942bd86d",
+    "src/sprint2_runner.py": "21da2ba86096100f594ffb506f62693bcc350bb37d699c991606e186b28dc127",
+    "inferensi.py": "319b1d60b4e792db7f5e111b5b801152a428f8dda7e64d9edcc7ffdb7b05c6da",
+    "scripts/bangun_purwarupa.py": "0f616344bd00897d9d190276de8a5ac65e75d1c6bfad42c82239d4a90d153396"
+  }
+}
