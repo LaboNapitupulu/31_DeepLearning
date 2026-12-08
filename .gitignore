@@ -10,3 +10,5 @@ __pycache__/
 # prediksi boleh di-commit (kecil); checkpoint model tidak
 !data/CATATAN-SESI.md
 results/simulasi/
+.pytest_cache/
+*.onnx.data

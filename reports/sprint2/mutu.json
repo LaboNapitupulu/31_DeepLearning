@@ -1,0 +1,52 @@
+{
+  "sumber": "arsip_resmi_sprint1",
+  "kondisi": 160,
+  "frame_asli": 193,
+  "median_interval_kamera_detik": 4.9842000007629395,
+  "protokol": [
+    {
+      "protokol": "k",
+      "jumlah_citra": 96,
+      "per_kelompok": {
+        "G3": 24,
+        "G2": 24,
+        "G4": 24,
+        "G1": 24
+      },
+      "ukuran_split": {
+        "train": 48,
+        "val": 24,
+        "test": 24
+      },
+      "data_hash": "3b4f5a626830a25da75811fcef3b0190",
+      "lampu_beda_dari_kondisi": 0
+    },
+    {
+      "protokol": "geser",
+      "jumlah_citra": 144,
+      "per_kelompok": {
+        "G3": 36,
+        "G2": 36,
+        "G4": 36,
+        "G1": 36
+      },
+      "ukuran_split": {
+        "train": 72,
+        "val": 36,
+        "test": 36
+      },
+      "data_hash": "9c461b24b6bed7c90d7f8430f6fb20af",
+      "lampu_beda_dari_kondisi": 63
+    }
+  ],
+  "hash_acuan_kartu": "29e0f18e89b65cbb209ee2dae782784d",
+  "hash_aktual": "9c461b24b6bed7c90d7f8430f6fb20af",
+  "hash_sesuai_acuan": false,
+  "data_uji_dievaluasi": false,
+  "catatan": [
+    "Hash aktual tidak diganti dengan hash acuan. Paket implementasi acuan belum dibagikan.",
+    "Koreksi lampu menggunakan nilai aktuator terakhir sebelum frame, bukan lampu kondisi yang digeser.",
+    "PWM 0/255 tidak otomatis dinamai mati/nyala tanpa kalibrasi fisik.",
+    "Ablation k vs geser juga mengubah jumlah/frame; kesimpulan harus menyebut keterbatasan ini."
+  ]
+}
