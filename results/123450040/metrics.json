@@ -1,13 +1,24 @@
 {
   "metrik": {
-    "val_acc": 0.475,
-    "val_macro_f1": 0.37957
+    "val_acc": 0.3888888888888889,
+    "val_macro_f1": 0.3356390977443609,
+    "val_mae": 0.9722222222222222
   },
   "seed": 1,
-  "data_hash": "ae9811140ba30965a9d7c5e94fabd85d",
-  "perangkat": "cpu laptop",
+  "data_hash": "9c461b24b6bed7c90d7f8430f6fb20af",
   "model": "cnn",
-  "n_val": 40,
+  "perangkat": "Windows CPU AMD64 Family 23 Model 104 Stepping 1, AuthenticAMD",
+  "n_val": 36,
   "n_test": 0,
-  "durasi_detik": 8.475
+  "durasi_detik": 13.597914,
+  "protokol": "geser",
+  "kelas": [
+    "0 orang",
+    "1 orang duduk",
+    "1 orang berdiri",
+    "2 orang",
+    "3 orang"
+  ],
+  "fold": null,
+  "varian": "final"
 }
