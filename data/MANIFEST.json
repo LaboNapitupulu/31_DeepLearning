@@ -1,5 +1,8 @@
 {
   "sumber": "https://sd.itera.ac.id/workbench/meja-5volt#data-meja",
-  "berkas": ["data/okupansi/dataset.npz", "data/okupansi/provenance.json"],
-  "catatan": "160 citra kurasi RGB 224x224 dengan label okupansi visual dan pembagian per kelompok. Provenance mencatat sidik anotasi, indeks, dan setiap citra sumber yang digunakan."
+  "berkas": [
+    "data/sprint2/geser/dataset.npz",
+    "data/sprint2/geser/provenance.json"
+  ],
+  "catatan": "Sprint 2: 144 bingkai asli, lima posisi, jendela [awal+10.5, awal+15), lampu as-of frame, G4 terkunci."
 }
