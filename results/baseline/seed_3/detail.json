@@ -1,0 +1,80 @@
+{
+  "data_hash": "9c461b24b6bed7c90d7f8430f6fb20af",
+  "seed": 3,
+  "konfigurasi": {
+    "seed": 3,
+    "epochs": 12,
+    "lr": 0.001,
+    "batch_size": 16,
+    "threads": 4,
+    "perangkat": "Windows CPU AMD64 Family 23 Model 104 Stepping 1, AuthenticAMD",
+    "dropout": 0.2,
+    "protokol": "geser",
+    "augmentasi": false,
+    "varian": "final",
+    "fold": null,
+    "final": false,
+    "out": null,
+    "fitur": "gabungan",
+    "pohon": 200,
+    "nim": "baseline"
+  },
+  "confusion_matrix": [
+    [
+      6,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      5,
+      2,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      2,
+      2,
+      1,
+      2
+    ],
+    [
+      2,
+      1,
+      0,
+      4,
+      0
+    ],
+    [
+      4,
+      0,
+      0,
+      0,
+      4
+    ]
+  ],
+  "f1_per_posisi": {
+    "0 orang": 0.5217391304347826,
+    "1 orang duduk": 0.3076923076923077,
+    "1 orang berdiri": 0.4444444444444444,
+    "2 orang": 0.6153846153846154,
+    "3 orang": 0.5714285714285714
+  },
+  "per_lampu_pwm": {
+    "0": {
+      "n": 20,
+      "val_acc": 0.6,
+      "val_macro_f1": 0.5361904761904761,
+      "val_mae": 0.7
+    },
+    "255": {
+      "n": 16,
+      "val_acc": 0.375,
+      "val_macro_f1": 0.3277777777777778,
+      "val_mae": 0.875
+    }
+  }
+}
