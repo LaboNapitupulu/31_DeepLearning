@@ -2,15 +2,15 @@
   "metrik": {
     "val_acc": 0.08333333333333333,
     "val_macro_f1": 0.05,
-    "val_mae": 0.7916666666666666
+    "val_mae": 0.8333333333333334
   },
   "seed": 1,
-  "data_hash": "3b4f5a626830a25da75811fcef3b0190",
+  "data_hash": "f734b46baa903cb170440f35574f668f",
   "model": "cnn",
-  "perangkat": "Windows CPU AMD64 Family 23 Model 104 Stepping 1, AuthenticAMD",
+  "perangkat": "Linux CPU ",
   "n_val": 24,
   "n_test": 0,
-  "durasi_detik": 6.891913,
+  "durasi_detik": 3.798465,
   "protokol": "k",
   "kelas": [
     "0 orang",
