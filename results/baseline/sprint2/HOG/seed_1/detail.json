@@ -1,5 +1,5 @@
 {
-  "data_hash": "9c461b24b6bed7c90d7f8430f6fb20af",
+  "data_hash": "cfd5371cd4c236c695005519e263dbed",
   "seed": 1,
   "konfigurasi": {
     "seed": 1,
@@ -7,7 +7,7 @@
     "lr": 0.001,
     "batch_size": 16,
     "threads": 4,
-    "perangkat": "Windows CPU AMD64 Family 23 Model 104 Stepping 1, AuthenticAMD",
+    "perangkat": "Linux CPU ",
     "dropout": 0.2,
     "protokol": "geser",
     "augmentasi": false,
