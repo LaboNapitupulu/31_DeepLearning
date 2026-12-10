@@ -1,13 +1,24 @@
 {
   "metrik": {
-    "val_acc": 0.425,
-    "val_macro_f1": 0.310816
+    "val_acc": 0.2777777777777778,
+    "val_macro_f1": 0.22213225371120107,
+    "val_mae": 0.7222222222222222
   },
   "seed": 1,
-  "data_hash": "ae9811140ba30965a9d7c5e94fabd85d",
-  "perangkat": "cpu laptop",
+  "data_hash": "cfd5371cd4c236c695005519e263dbed",
   "model": "trf",
-  "n_val": 40,
+  "perangkat": "Linux CPU ",
+  "n_val": 36,
   "n_test": 0,
-  "durasi_detik": 8.343
+  "durasi_detik": 3.030523,
+  "protokol": "geser",
+  "kelas": [
+    "0 orang",
+    "1 orang duduk",
+    "1 orang berdiri",
+    "2 orang",
+    "3 orang"
+  ],
+  "fold": null,
+  "varian": "final"
 }
