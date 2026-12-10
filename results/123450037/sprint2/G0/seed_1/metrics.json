@@ -1,0 +1,24 @@
+{
+  "metrik": {
+    "val_acc": 0.16666666666666666,
+    "val_macro_f1": 0.10714285714285714,
+    "val_mae": 0.7916666666666666
+  },
+  "seed": 1,
+  "data_hash": "3b4f5a626830a25da75811fcef3b0190",
+  "model": "tl",
+  "perangkat": "Windows CPU AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "n_val": 24,
+  "n_test": 0,
+  "durasi_detik": 5.06345,
+  "protokol": "k",
+  "kelas": [
+    "0 orang",
+    "1 orang duduk",
+    "1 orang berdiri",
+    "2 orang",
+    "3 orang"
+  ],
+  "fold": null,
+  "varian": "G0"
+}

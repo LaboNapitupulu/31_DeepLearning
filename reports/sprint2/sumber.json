@@ -1,0 +1,17 @@
+{
+  "sumber_data": "https://sd.itera.ac.id/workbench/meja-5volt#data-meja",
+  "arsip": {
+    "tim31_sesi-20261123-120519.tar.gz": {
+      "bytes": 6268912,
+      "sha256": "dbf1a438e4c2073ab5e2925e73175588dc66d0902065347ad06092c06fa1345d"
+    },
+    "tim31_web-20261123-120524-ed41.tar": {
+      "bytes": 7230464,
+      "sha256": "56e1349bfcda94454245bcebfefaf9d65aa9171f56310d3a4918a7d125d52b9b"
+    },
+    "mobilenet_v3_small-047dcff4.pth": {
+      "url": "https://download.pytorch.org/models/mobilenet_v3_small-047dcff4.pth",
+      "sha256": "047dcff4addef86ea5bc2eff13c9614dc11f47ab1160d0a71a25e7db994f4e1f"
+    }
+  }
+}

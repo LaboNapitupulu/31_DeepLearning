@@ -1,0 +1,24 @@
+{
+  "metrik": {
+    "val_acc": 0.2777777777777778,
+    "val_macro_f1": 0.2069264069264069,
+    "val_mae": 1.25
+  },
+  "seed": 1,
+  "data_hash": "cfd5371cd4c236c695005519e263dbed",
+  "model": "cnn",
+  "perangkat": "Linux CPU ",
+  "n_val": 36,
+  "n_test": 0,
+  "durasi_detik": 6.380623,
+  "protokol": "geser",
+  "kelas": [
+    "0 orang",
+    "1 orang duduk",
+    "1 orang berdiri",
+    "2 orang",
+    "3 orang"
+  ],
+  "fold": null,
+  "varian": "A1"
+}

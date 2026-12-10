@@ -1,0 +1,211 @@
+{
+  "tanggal": "2026-12-08",
+  "mesin": {
+    "sistem": "Windows-11-10.0.26200-SP0",
+    "cpu": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+    "torch_threads": 4
+  },
+  "cakupan_latensi": "Satu RGB uint8: orientasi/resize, fitur atau tensor, dan prediksi; pemuatan model dan baca file dikecualikan.",
+  "aturan": "Shortlist RF/CNN/TL dalam 0,03 F1 rerata tiga seed terbaik; bila LOO tersedia, dalam 0,03 LOO terbaik pada shortlist; pilih median latensi terkecil, lalu ukuran. Aturan praktis tim, bukan uji signifikansi.",
+  "kandidat": [
+    {
+      "nim": "baseline",
+      "jalur": "RF",
+      "format": "joblib",
+      "berkas": "model.joblib",
+      "kelas": [
+        "0 orang",
+        "1 orang duduk",
+        "1 orang berdiri",
+        "2 orang",
+        "3 orang"
+      ],
+      "jumlah": [
+        0,
+        1,
+        1,
+        2,
+        3
+      ],
+      "data_hash": "9c461b24b6bed7c90d7f8430f6fb20af",
+      "seed_artefak": 1,
+      "f1_mean": 0.49825667408276103,
+      "f1_std": 0.09241454218658736,
+      "loo_f1_mean": 0.6088573248291919,
+      "ukuran_KiB": 100.51953125,
+      "latensi_median_ms": 34.59055,
+      "latensi_p95_ms": 38.706405000000004,
+      "ulangan": 50,
+      "pemanasan": 10,
+      "threads": 1,
+      "prediksi_artefak_cocok": true,
+      "shortlist_bmin": true
+    },
+    {
+      "nim": "123450040",
+      "jalur": "CNN",
+      "format": "onnx",
+      "berkas": "model.onnx",
+      "kelas": [
+        "0 orang",
+        "1 orang duduk",
+        "1 orang berdiri",
+        "2 orang",
+        "3 orang"
+      ],
+      "jumlah": [
+        0,
+        1,
+        1,
+        2,
+        3
+      ],
+      "data_hash": "9c461b24b6bed7c90d7f8430f6fb20af",
+      "seed_artefak": 1,
+      "f1_mean": 0.23746374483216592,
+      "f1_std": 0.10825407757573006,
+      "loo_f1_mean": 0.5010055733739945,
+      "ukuran_KiB": 102.29296875,
+      "latensi_median_ms": 2.0513000000000003,
+      "latensi_p95_ms": 2.311435,
+      "ulangan": 50,
+      "pemanasan": 10,
+      "threads": 4,
+      "prediksi_artefak_cocok": true,
+      "shortlist_bmin": true
+    },
+    {
+      "nim": "123450037",
+      "jalur": "MobileNetV3-Small",
+      "format": "onnx",
+      "berkas": "model.onnx",
+      "kelas": [
+        "0 orang",
+        "1 orang duduk",
+        "1 orang berdiri",
+        "2 orang",
+        "3 orang"
+      ],
+      "jumlah": [
+        0,
+        1,
+        1,
+        2,
+        3
+      ],
+      "data_hash": "9c461b24b6bed7c90d7f8430f6fb20af",
+      "seed_artefak": 1,
+      "f1_mean": 0.5880786997660062,
+      "f1_std": 0.005521122260941529,
+      "loo_f1_mean": 0.645911554905363,
+      "ukuran_KiB": 3641.7998046875,
+      "latensi_median_ms": 3.92355,
+      "latensi_p95_ms": 4.47887,
+      "ulangan": 50,
+      "pemanasan": 10,
+      "threads": 4,
+      "prediksi_artefak_cocok": true,
+      "shortlist_bmin": true
+    }
+  ],
+  "pembanding_native_dilewati": [
+    {
+      "nim": "123450091",
+      "jalur": "GRU",
+      "alasan": "Checkpoint atau modul belum tersedia; bukan kandidat shortlist B-min."
+    },
+    {
+      "nim": "123450078",
+      "jalur": "Transformer",
+      "alasan": "Checkpoint atau modul belum tersedia; bukan kandidat shortlist B-min."
+    }
+  ],
+  "terpilih": {
+    "nim": "123450037",
+    "jalur": "MobileNetV3-Small",
+    "format": "onnx",
+    "berkas": "model.onnx",
+    "kelas": [
+      "0 orang",
+      "1 orang duduk",
+      "1 orang berdiri",
+      "2 orang",
+      "3 orang"
+    ],
+    "jumlah": [
+      0,
+      1,
+      1,
+      2,
+      3
+    ],
+    "data_hash": "9c461b24b6bed7c90d7f8430f6fb20af",
+    "seed_artefak": 1,
+    "f1_mean": 0.5880786997660062,
+    "f1_std": 0.005521122260941529,
+    "loo_f1_mean": 0.645911554905363,
+    "ukuran_KiB": 3641.7998046875,
+    "latensi_median_ms": 3.92355,
+    "latensi_p95_ms": 4.47887,
+    "ulangan": 50,
+    "pemanasan": 10,
+    "threads": 4,
+    "prediksi_artefak_cocok": true,
+    "shortlist_bmin": true
+  },
+  "contoh_validasi": [
+    {
+      "berkas": "f000158.jpg",
+      "kelompok": "G1",
+      "label": "0 orang",
+      "label_jumlah": 0,
+      "kelas": 0,
+      "posisi": "0 orang",
+      "jumlah_orang": 0
+    },
+    {
+      "berkas": "f000163.jpg",
+      "kelompok": "G1",
+      "label": "1 orang duduk",
+      "label_jumlah": 1,
+      "kelas": 1,
+      "posisi": "1 orang duduk",
+      "jumlah_orang": 1
+    },
+    {
+      "berkas": "f000159.jpg",
+      "kelompok": "G1",
+      "label": "1 orang berdiri",
+      "label_jumlah": 1,
+      "kelas": 1,
+      "posisi": "1 orang duduk",
+      "jumlah_orang": 1
+    },
+    {
+      "berkas": "f000160.jpg",
+      "kelompok": "G1",
+      "label": "2 orang",
+      "label_jumlah": 2,
+      "kelas": 3,
+      "posisi": "2 orang",
+      "jumlah_orang": 2
+    },
+    {
+      "berkas": "f000164.jpg",
+      "kelompok": "G1",
+      "label": "3 orang",
+      "label_jumlah": 3,
+      "kelas": 4,
+      "posisi": "3 orang",
+      "jumlah_orang": 3
+    }
+  ],
+  "n_test": 0,
+  "catatan": [
+    "Lima contoh berupa tabel tanpa foto; tidak ada wajah partisipan yang dipublikasikan.",
+    "GRU/Transformer diukur memakai checkpoint PyTorch sebagai pembanding; ukurannya bukan ONNX dan bukan artefak deploy B-min.",
+    "Ukuran artefak berbeda dari ukuran ZIP/checkpoint latih; KiB = bytes/1024.",
+    "Latensi berasal dari CPU laptop ini, bukan klaim pengukuran pada komputer meja.",
+    "Seed 1 dipakai untuk artefak, bukan memilih seed terbaik; kualitas dilaporkan dari ketiga seed."
+  ]
+}

@@ -1,5 +1,8 @@
 {
-  "sumber": "https://… (tautan dataset dari kartu Kasus tim di Workbench)",
-  "berkas": ["data/latih.csv"],
-  "catatan": "Isi pada Sprint 0: versi/tanggal unduh, jumlah baris, dan perubahan (bila ada). Berkas data sendiri tidak di-commit."
+  "sumber": "https://sd.itera.ac.id/workbench/meja-5volt#data-meja",
+  "berkas": [
+    "data/sprint2/geser/dataset.npz",
+    "data/sprint2/geser/provenance.json"
+  ],
+  "catatan": "Sprint 2: 144 bingkai asli, lima posisi, jendela [awal+10.5, awal+15), lampu as-of frame, G4 terkunci."
 }

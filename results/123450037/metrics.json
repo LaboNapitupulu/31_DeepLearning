@@ -1,16 +1,24 @@
 {
   "metrik": {
-    "val_acc": 0.842333,
-    "val_macro_f1": 0.841142
+    "val_acc": 0.6388888888888888,
+    "val_macro_f1": 0.5944476576055523,
+    "val_mae": 0.3611111111111111
   },
-  "seed": 2026,
-  "data_hash": "42d7ac7f6bd298d04c19a58de0bb6a97",
-  "perangkat": "cpu laptop",
+  "seed": 1,
+  "data_hash": "9c461b24b6bed7c90d7f8430f6fb20af",
   "model": "tl",
-  "n_val": 6000,
+  "perangkat": "Windows CPU AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "n_val": 36,
   "n_test": 0,
-  "durasi_detik": 1.4,
-  "status": "demo_starter_berhasil",
-  "dataset": "Fashion-MNIST",
-  "tujuan": "Bukti alur starter berjalan; bukan evaluasi kasus penghitung orang tim"
+  "durasi_detik": 9.569359,
+  "protokol": "geser",
+  "kelas": [
+    "0 orang",
+    "1 orang duduk",
+    "1 orang berdiri",
+    "2 orang",
+    "3 orang"
+  ],
+  "fold": null,
+  "varian": "final"
 }

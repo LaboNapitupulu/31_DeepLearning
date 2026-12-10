@@ -1,0 +1,13 @@
+tanggal,kelompok,berkas,label_anotasi,catatan_pengamatan,tindak_lanjut
+2026-12-04,G1,f000128.jpg,1,Satu orang berdiri di belakang meja,Pertahankan anotasi asli
+2026-12-04,G1,f000141.jpg,1,Satu orang berdiri di belakang meja,Pertahankan anotasi asli
+2026-12-04,G1,f000153.jpg,1,Satu orang duduk dan bagian sosok di tepi kanan,Perjelas aturan sosok parsial dan batas area
+2026-12-04,G2,f000073.jpg,0,Area meja kosong,Pertahankan anotasi asli
+2026-12-04,G2,f000047.jpg,3,Tiga sosok dengan bagian tubuh di tepi dan indikasi perpindahan,Periksa kestabilan sebelum awal rentang frame
+2026-12-04,G2,f000055.jpg,3,Tiga orang di belakang meja,Pertahankan anotasi asli
+2026-12-04,G3,f000039.jpg,1,Satu orang duduk dengan bagian sosok di tepi kiri,Perjelas aturan sosok parsial dan batas area
+2026-12-04,G3,f000040.jpg,0,Area meja kosong tetapi sosok parsial tampak di tepi kanan,Label nol memerlukan definisi area yang eksplisit
+2026-12-04,G3,f000036.jpg,2,Dua orang di belakang meja sedangkan slot rancangan tiga,Audit selisih rancangan tanpa menyimpulkan penyebab gerak
+2026-12-04,G4,f000107.jpg,1,Satu orang di belakang meja dan sosok parsial di tepi kiri,Perjelas aturan sosok parsial dan batas area
+2026-12-04,G4,f000117.jpg,1,Indikasi perpindahan sosok dekat meja dan sosok parsial di kiri,Periksa kestabilan sebelum awal rentang frame
+2026-12-04,G4,f000116.jpg,0,Area meja kosong,Pertahankan anotasi asli
