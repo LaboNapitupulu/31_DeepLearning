@@ -4,7 +4,7 @@
     2,
     3
   ],
-  "data_hash": "9c461b24b6bed7c90d7f8430f6fb20af",
+  "data_hash": "cfd5371cd4c236c695005519e263dbed",
   "n_test": 0,
   "metrik": {
     "val_macro_f1": {
