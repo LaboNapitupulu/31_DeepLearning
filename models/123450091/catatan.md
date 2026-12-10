@@ -9,7 +9,7 @@ Jalur diuji dengan `python run_all.py --simulasi --hanya 123450091 --tanpa-basel
 Kandidat Sprint 2 adalah mengubah ukuran pooling dan mengevaluasi dampak dropout.
 Run primer seed 1 mencatat akurasi 57,50% dan MAE 0,6250 orang di validasi.
 
-## Sprint 2 — lima posisi, 7 Desember 2026
+## Sprint 2 — protokol Workbench 144 bingkai
 
 Muhammad Ridwan (123450091) · GRU dan protokol · kartu #21, #24.
 
@@ -30,7 +30,3 @@ Kesimpulan ablation augmentasi: F1 G1 0.2763 vs A1 0.2652; konfigurasi dengan ni
 | val_mae | 0.8889 ± 0.1111 |
 
 LOO pengembangan (seed 1; G4 tetap terkunci): G1=0.2763, G2=0.4347, G3=0.4912; rerata 0.4008.
-
-Hash aktual: `9c461b24b6bed7c90d7f8430f6fb20af`. Hash acuan pembimbing `29e0f18e89b65cbb209ee2dae782784d` belum sama; butuh konfirmasi/paket referensi.
-Artefak tiga seed disimpan terpisah pada `results/<nim>/sprint2/final/seed_1..3/`; metrics utama mewakili seed 1, bukan rerata yang disamarkan sebagai satu seed.
-Angka berasal dari artefak eksekusi CPU; perangkat dicatat pada metrics.json dan laporan reproduksi. Paket awal disiapkan terpusat pada laptop Labo. Anggota penerima paket wajib meninjau kode dan mencatat hasil pengulangan sendiri sebelum mengajukan PR. Data uji tidak dievaluasi.

@@ -5,12 +5,12 @@
     "val_mae": 1.0
   },
   "seed": 3,
-  "data_hash": "9c461b24b6bed7c90d7f8430f6fb20af",
+  "data_hash": "cfd5371cd4c236c695005519e263dbed",
   "model": "rnn",
-  "perangkat": "Windows CPU AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+  "perangkat": "Linux CPU ",
   "n_val": 36,
   "n_test": 0,
-  "durasi_detik": 1.539565,
+  "durasi_detik": 3.065868,
   "protokol": "geser",
   "kelas": [
     "0 orang",
