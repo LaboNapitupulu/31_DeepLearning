@@ -1,0 +1,50 @@
+{
+  "tanggal_wib": "2026-12-09T16:07:50.277721+07:00",
+  "jenis": "Salinan kode acuan dan calon integrasi dalam folder bersih, dengan tahapan dijalankan terpisah.",
+  "commit_acuan": "9032b1b06003247ba0d9c67c424ede6146e3f161",
+  "git_tree_acuan": "3fc4c961bc911cff495da06737922c3079f7e3ef",
+  "lingkungan": {
+    "os": "Fedora Linux",
+    "perangkat": "Lenovo LOQ15IAX9",
+    "backend": "CPU",
+    "python": "3.14.10",
+    "torch": "2.14.0+cpu",
+    "torchvision": "0.29.0+cpu",
+    "numpy": "2.5.3",
+    "Pillow": "12.3.0",
+    "scikit-learn": "1.9.1",
+    "onnx": "1.23.2",
+    "onnxruntime": "1.32.0",
+    "pytest": "8.4.2",
+    "joblib": "1.6.0"
+  },
+  "split": {
+    "train": 72,
+    "val": 36,
+    "test_terkunci": 36
+  },
+  "data_hash": "cfd5371cd4c236c695005519e263dbed",
+  "hash_acuan": "29e0f18e89b65cbb209ee2dae782784d",
+  "hash_sesuai_acuan": false,
+  "perintah": [
+    "python -m src.protokol.mutu --arsip-sesi data/arsip/tim31_sesi-20261123-120519.tar.gz --arsip-kamera data/arsip/tim31_web-20261123-120524-ed41.tar",
+    "python run_all.py --hanya 123450040 123450091 123450078 baseline --seeds 1 2 3 --loo",
+    "python run_all.py --hanya 123450037 --seeds 1 2 3 --loo",
+    "python -m pytest -q",
+    "python -c 'from src.sprint2_runner import starter; starter([1,2,3])'",
+    "python -m src.protokol.analisis",
+    "python scripts/periksa_hasil_sprint2.py",
+    "python scripts/bangun_purwarupa.py",
+    "python scripts/dokumen_sprint2.py"
+  ],
+  "tes_lolos": 16,
+  "run_artefak_diperiksa": 48,
+  "run_cocok_dengan_ulang_sebagian": 20,
+  "n_test": 0,
+  "catatan": [
+    "Wrapper satu perintah tersedia, tetapi percobaan wrapper dihentikan oleh putus sesi saat pelatihan.",
+    "Bukti utama diterbitkan dari rangkaian tahap lengkap pada salinan bersih yang sama.",
+    "Pengukuran ini tidak mencatat total durasi satu perintah atau penyiapan lingkungan dari nol.",
+    "Main setelah integrasi seluruh tugas dan impor draf Portofolio belum diverifikasi."
+  ]
+}

@@ -1,135 +1,64 @@
-# Tim 31 · Estimasi okupansi area meja
+# Tim 31 — Estimasi okupansi area meja dari citra
 
-Proyek ini mengestimasi jumlah orang di area meja dari citra RGB 224×224 piksel. Targetnya empat kelas, 0 hingga 3 orang. Posisi duduk dan berdiri dikelompokkan dalam kelas 1.
+**MobileNetV3-Small** terpilih sebagai purwarupa dengan F1-makro **0,5881 ± 0,0055** dan median latensi **1,952 ms** pada CPU.
 
-Data primer disesuaikan menjadi **160 citra**. Pemisahan berdasarkan kelompok menghasilkan 80 citra latih (G2 dan G3), 40 validasi (G1), dan 40 uji (G4). Hasil yang tercatat pada Sprint 1 berasal dari data validasi dengan seed 1.
+Pertanyaan: dapatkah satu bingkai kamera membedakan 0 orang, satu orang
+duduk/berdiri, dua, dan tiga orang di depan meja? Hasil posisi juga dipetakan
+ke jumlah untuk penghitungan okupansi. Sprint 2 memakai rekaman Sprint 1;
+tidak ada pengambilan data baru dan tidak ada evaluasi data uji G4.
 
-## Hasil validasi
+## Data dan protokol
 
-| Model | Akurasi | Macro-F1 | MAE (orang) |
+Sesi `sesi-20261123-120519` + kamera `web-20261123-120524-ed41` dari
+[Meja 5 Volt](https://sd.itera.ac.id/workbench/meja-5volt#data-meja).
+Arsip tersebut berisi 193 foto mentah dengan median interval kamera 4,9842 detik.
+Jendela terkoreksi [awal kondisi+10,5, awal+15,0) s menghasilkan 144 bingkai;
+latih G2/G3=72, validasi G1=36, G4=36 terkunci.
+
+Label lima posisi; MAE memakai jumlah [0,1,1,2,3]. Normalisasi hanya latih;
+augmentasi cermin/geser/kecerahan hanya latih. Lampu dipasangkan pada waktu
+foto dari aktuator. [PROTOKOL](src/protokol/PROTOKOL.md).
+
+## Komparasi tiga seed
+
+Data uji G4 tidak dievaluasi.
+
+Rincian audit data tercatat di `reports/sprint2/mutu.json`.
+
+| Jalur | F1-makro rerata ± sb | Akurasi rerata ± sb | MAE orang rerata ± sb |
 |---|---:|---:|---:|
-| Baseline starter | 25,00% | 0,1000 | 1,2250 |
-| Random Forest + HOG + histogram warna | 60,00% | 0,5413 | 0,6000 |
-| MobileNetV2 | 65,00% | 0,4318 | 0,4250 |
-| CNN | 47,50% | 0,3796 | 0,7250 |
-| Transformer | 42,50% | 0,3108 | 0,7250 |
-| GRU | 57,50% | 0,4157 | 0,6250 |
+| TL MobileNetV3-Small | 0.5881 ± 0.0055 | 0.6389 ± 0.0000 | 0.4074 ± 0.0424 |
+| CNN | 0.2257 ± 0.0985 | 0.2685 ± 0.0976 | 1.0741 ± 0.0321 |
+| Transformer | 0.1960 ± 0.0242 | 0.2500 ± 0.0278 | 0.8241 ± 0.0893 |
+| GRU | 0.2800 ± 0.0776 | 0.3333 ± 0.0556 | 0.8889 ± 0.1111 |
+| RF HOG+warna | 0.4983 ± 0.0924 | 0.5000 ± 0.0833 | 0.7685 ± 0.0699 |
+| Starter dosen | 0.0571 ± 0.0000 | 0.1667 ± 0.0000 | 1.4722 ± 0.0000 |
 
-Angka validasi mengikuti artefak primer terbaru di `results/` dan
-[laporan komparasi](reports/hasil_komparasi.md). Run lokal CNN memiliki satu
-prediksi berbeda dari artefak awal tim; perbedaan tersebut dicatat tanpa
-mengubah hasil agar mengikuti laporan lama. Bukti uji integrasi awal tetap
-tersedia di [tabel uji terpisah](sprint/10_rekaman-demo/hasil-komparasi-lokal.md).
+Simpangan baku sampel memakai ddof=1. Angka ini bukan hasil uji akhir dan tidak langsung sebanding dengan target empat kelas Sprint 1.
 
-## Demo Sprint 1
+## Purwarupa
 
-[Tonton video Demo Sprint 1 Tim 31 di Google Drive](https://drive.google.com/file/d/1SSENODW6TGfoZSxkIcr_du-m5E-u_YLp/view?usp=sharing).
+Purwarupa terpilih: **MobileNetV3-Small** (onnx, artefak seed 1).
+Ukuran **3641.80 KiB**, median latensi **1.952 ms**, p95 **2.070 ms** pada CPU yang dicatat dalam laporan pengukuran.
 
-Penanggung jawab rekaman: Labo Napitupulu (123450037).
-[Dokumentasi tugas #10](sprint/10_rekaman-demo/README.md) memuat tautan video,
-bukti uji runner, dan panduan reproduksi. Video di Drive menjadi rujukan
-pengumpulan; file video tidak disalin ke Git.
+Aturan pemilihan: Shortlist RF/CNN/TL dalam 0,03 F1 rerata tiga seed terbaik; bila LOO tersedia, dalam 0,03 LOO terbaik pada shortlist; pilih median latensi terkecil, lalu ukuran. Aturan praktis tim, bukan uji signifikansi.
 
-## Menjalankan ulang di Windows
+| Jalur | Backend artefak | F1 tiga seed | LOO F1 | KiB | Median ms | p95 ms |
+|---|---|---:|---:|---:|---:|---:|
+| RF | joblib | 0.4983 ± 0.0924 | 0.6089 | 99.10 | 14.376 | 14.729 |
+| CNN | onnx | 0.2257 ± 0.0985 | 0.4948 | 102.29 | 0.987 | 1.059 |
+| MobileNetV3-Small | onnx | 0.5881 ± 0.0055 | 0.6459 | 3641.80 | 1.952 | 2.070 |
+| GRU | pytorch | 0.2800 ± 0.0776 | 0.4008 | 146.09 | 1.844 | 2.186 |
+| Transformer | pytorch | 0.1960 ± 0.0242 | 0.2660 | 1053.74 | 1.943 | 2.456 |
 
-Jalankan PowerShell dari akar repositori. Lingkungan `.venv` di laptop Labo
-sudah memuat dependensi proyek. Untuk lingkungan Python baru, buat `.venv`
-dengan Python 3.12, pasang PyTorch/torchvision CPU, lalu dependensi lainnya:
+Satu RGB uint8: orientasi/resize, fitur atau tensor, dan prediksi; pemuatan model dan baca file dikecualikan.
+10 pemanasan, 50 pengukuran satu bingkai, model sudah dimuat. Ini bukan pengukuran pada komputer meja.
+RF memakai n_jobs=1; ONNX dan PyTorch memakai empat thread CPU. Konfigurasi ini bagian dari hasil pengukuran, bukan jaminan peringkat pada mesin lain.
+Ukuran GRU/Transformer adalah checkpoint PyTorch; tidak disamakan dengan ukuran ONNX atau kandidat deploy. Starter dosen tidak menjadi kandidat purwarupa.
 
-```powershell
-python -m venv .venv
-.\.venv\Scripts\python.exe -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
-```
+Lima contoh dari validasi G1, tanpa foto/wajah yang dipublikasikan:
 
-Sebelum menjalankan model, pastikan tersedia:
-
-- `data/okupansi/dataset.npz` dan `data/okupansi/provenance.json` dari paket data tim.
-- `data/MANIFEST.json` dari repositori. Hash primer yang dipakai Sprint 1:
-  `ae9811140ba30965a9d7c5e94fabd85d`.
-- `data/mobilenet_v2-7ebf99e0.pth`, bobot ImageNet MobileNetV2.
-
-Data dan bobot tidak disimpan di Git. Paket `DAATAA.zip` yang diterima tim
-menyediakan dataset, citra sumber, anotasi visual, dan indeks kamera. Bobot
-MobileNetV2 dapat diunduh dari sumber PyTorch:
-
-```powershell
-Invoke-WebRequest https://download.pytorch.org/models/mobilenet_v2-7ebf99e0.pth -OutFile data/mobilenet_v2-7ebf99e0.pth
-```
-
-Untuk demo Sprint 1, periksa data, lalu latih seluruh model dengan satu seed:
-
-```powershell
-.\.venv\Scripts\python.exe -B sprint/10_rekaman-demo/periksa_data.py
-.\.venv\Scripts\python.exe -u -B run_all.py --seeds 1 --bobot-tl data/mobilenet_v2-7ebf99e0.pth
-```
-
-Runner menjalankan baseline starter, Histogram RGB + HOG + Random Forest,
-MobileNetV2, CNN, Transformer, dan GRU. Hasil terbaru ditulis ke `results/`
-dan tabel `reports/hasil_komparasi.md`, termasuk durasi run tersebut.
-Tanpa `--final`, hanya prediksi validasi yang dinilai. Evaluasi uji G4
-ditunda sampai sprint terakhir oleh Penjaga Data.
-
-Untuk uji mekanisme dengan citra sintetis:
-
-```powershell
-.\.venv\Scripts\python.exe -u -B run_all.py --simulasi --seeds 1
-```
-
-Hasil sintetis disimpan terpisah di `results/simulasi/` dan tidak dipakai
-sebagai angka komparasi data primer. [Panduan merekam demo #10](sprint/10_rekaman-demo/panduan-rekaman.md)
-memuat susunan video dan naskah singkat. [Bukti uji integrasi lokal](sprint/10_rekaman-demo/hasil-integrasi-lokal.json)
-memuat hasil verifikasi runner pada salinan kode dan data yang terpisah.
-
-## Berkas proyek
-
-| Berkas | Isi |
-|---|---|
-| [run_all.py](run_all.py) | Runner simulasi dan data primer |
-| [Laporan komparasi](reports/hasil_komparasi.md) | Metrik validasi seed 1, durasi, dan data hash |
-| [Indeks model](models/README.md) | Kode, metrik, dan prediksi per model |
-| [Indeks sprint](sprint/README.md) | Berkas per kartu Workbench |
-
-## Sprint 2 — TL dan purwarupa B-min
-
-Data Sprint 2 memakai arsip Sprint 1 asli, jendela [awal kondisi +10,5; +15,0) detik,
-median selang kamera 4,9842 detik, dan lima posisi. Latih G2/G3=72 bingkai,
-validasi G1=36; G4 tetap terkunci. Ini pembaruan TL/purwarupa; tabel komparasi
-seluruh anggota akan diperbarui integrator setelah PR semua jalur digabung.
-
-TL MobileNetV3-Small (backbone ImageNet beku), konfigurasi akhir G1 tanpa
-augmentasi, seed 1/2/3: F1-makro 0.5881 ± 0.0055,
-akurasi 0.6389 ± 0.0000,
-MAE jumlah orang 0.4074 ± 0.0424.
-Simpangan baku sampel ddof=1. Ablation G0/G1 dan augmentasi tersedia di
-`models/123450037/catatan.md`; label jumlah dipetakan [0,1,1,2,3].
-
-**B-min: MobileNetV3-Small**, artefak onnx seed 1, ukuran
-**3641.80 KiB**, median **3.924 ms**, p95
-4.479 ms di CPU laptop yang dicatat pada
-`reports/sprint2/purwarupa.json`, tanggal 2026-12-08.
-
-| Jalur | F1 tiga seed | KiB | Median CPU ms |
-|---|---:|---:|---:|
-| RF | 0.4983 ± 0.0924 | 100.52 | 34.591 |
-| CNN | 0.2375 ± 0.1083 | 102.29 | 2.051 |
-| MobileNetV3-Small | 0.5881 ± 0.0055 | 3641.80 | 3.924 |
-
-Pemilihan mempertimbangkan F1 tiga seed, LOO pengembangan, latensi, dan ukuran:
-Shortlist RF/CNN/TL dalam 0,03 F1 rerata tiga seed terbaik; bila LOO tersedia, dalam 0,03 LOO terbaik pada shortlist; pilih median latensi terkecil, lalu ukuran. Aturan praktis tim, bukan uji signifikansi. RF lebih kecil, CNN lebih cepat, tetapi kualitas validasi
-TL lebih tinggi pada data ini dan latensinya tetap beberapa milidetik.
-Ini bukan uji signifikansi atau klaim pengukuran di komputer meja.
-LOO hanya G1–G3, bersifat eksploratif. GRU/Transformer merupakan pembanding
-tambahan jika checkpoint tersedia; tidak termasuk shortlist deploy RF/CNN/TL.
-
-Latensi mencakup resize, pembuatan tensor/fitur dan prediksi satu RGB uint8;
-model sudah dimuat, baca file dikecualikan. Sepuluh pemanasan dan
-50 pengukuran; RF satu thread, ONNX empat thread.
-Prediksi artefak kandidat diperiksa terhadap seluruh 36 bingkai validasi.
-
-Lima contoh berikut hanya validasi, tanpa menerbitkan foto/wajah:
-
-| Bingkai validasi G1 | Label posisi | Prediksi | Label jumlah | Prediksi jumlah |
+| Berkas asli | Label posisi | Prediksi posisi | Label jumlah | Prediksi jumlah |
 |---|---|---|---:|---:|
 | f000158.jpg | 0 orang | 0 orang | 0 | 0 |
 | f000163.jpg | 1 orang duduk | 1 orang duduk | 1 | 1 |
@@ -137,34 +66,41 @@ Lima contoh berikut hanya validasi, tanpa menerbitkan foto/wajah:
 | f000160.jpg | 2 orang | 2 orang | 2 | 2 |
 | f000164.jpg | 3 orang | 3 orang | 3 | 3 |
 
-Inferensi CPU tanpa PyTorch:
+Artefak dan metadata tersedia pada `purwarupa/`. Input RGB, ukuran diproses
+224×224; keluaran posisi dan jumlah orang. Contoh di atas hanya validasi G1.
 
-```powershell
-python -m pip install -r purwarupa/requirements-inferensi.txt
-python inferensi.py --gambar "C:/data/bingkai.jpg"
-```
+## Bukti reproduksi
 
-Untuk mengulangi pelatihan TL dan pengukuran B-min dari main tahap ini,
-siapkan Python 3.12, dependensi, serta dua arsip asli di C:/data/:
+Pengujian pada salinan bersih calon integrasi menghasilkan 48 run terverifikasi dan 16 tes lolos. Tahapan aktual dicatat di `reports/sprint2/reproduksi-fedora-144.json`.
 
-```powershell
-python -m pip install -r requirements.txt
-python -m src.protokol.mutu --arsip-sesi "C:/data/tim31_sesi-20261123-120519.tar.gz" --arsip-kamera "C:/data/tim31_web-20261123-120524-ed41.tar"
-python -m pytest -q
-python -m src.sprint2_runner --hanya 123450037 --seeds 1 2 3 --loo
-python models/123450040/sprint2.py --seed 1 --out data/sprint2/checkpoint-cpu/123450040
-python -m src.pembanding.sprint2 --seed 1 --out data/sprint2/checkpoint-cpu/baseline
-python scripts/bangun_purwarupa.py --checkpoint-root data/sprint2/checkpoint-cpu
-python scripts/periksa_labo_sprint2.py
-python scripts/dokumen_labo_sprint2.py
-```
+## Batas berlaku
 
-Checkpoint CNN/RF di folder data hanya dibuat untuk ekspor/benchmark;
-hasil Aprilia di results tetap menjadi acuan. Bobot ImageNet resmi
-diunduh otomatis bila cache belum tersedia. Jangan memakai `--final`.
-Data asli dan checkpoint tidak di-commit.
+Jumlah data kecil. G0/G1 berbeda 96/144 bingkai; label berasal dari
+rancangan setelah koreksi, bukan anotasi visual ulang penuh. Duduk/berdiri
+dan 2/3 orang masih dapat tertukar. Analisis lampu berdasarkan aktuator,
+bukan bukti sebab-akibat pengaruh cahaya. Tiga seed dan LOO G1-G3 bukan
+evaluasi G4 atau jaminan generalisasi ke kamera/ruangan lain.
+LOO dipakai sebagai pemeriksaan stabilitas eksploratif, bukan nested CV;
+konfigurasi sebelumnya sudah dipilih memakai validasi G1.
 
-Hash aktual: `9c461b24b6bed7c90d7f8430f6fb20af`, sama dengan MANIFEST aktif.
-Acuan kartu data `29e0f18e89b65cbb209ee2dae782784d` belum cocok dan masih
-memerlukan konfirmasi pembimbing. Jumlah data kecil; hasil validasi bukan
-jaminan untuk ruangan/kamera lain. Bukti verifikasi: `reports/sprint2/verifikasi-labo.json`.
+
+## Anggota dan dokumen
+
+| Anggota | NIM | Jalur/peran | Kartu |
+|---|---|---|---|
+| Labo Napitupulu | 123450037 | TL MobileNetV3-Small | #20, #26 |
+| Aprilia Dewi Hutapea | 123450040 | CNN dan pembanding RF | #19, #23 |
+| Givaro Ananta | 123450078 | Transformer dan integrasi | #22, #25, #27, #28 |
+| Muhammad Ridwan | 123450091 | GRU dan protokol | #21, #24 |
+
+- [Laporan tim](reports/tim.md), [hasil komparasi](reports/hasil_komparasi.md)
+- [Analisis lampu](reports/sprint2/per-lampu.md), [verifikasi artefak](reports/sprint2/verifikasi-artefak.json)
+- [F1 per posisi](reports/sprint2/per-posisi.md), [matriks kebingungan](reports/sprint2/matriks.md)
+- [Urutan penerapan paket dan PR](docs/SPRINT2-URUTAN-PR.md)
+- [Catatan penggunaan alat bantu](AI_LOG.md)
+
+## Arsip Sprint 1
+
+[Video demo](https://drive.google.com/file/d/1SSENODW6TGfoZSxkIcr_du-m5E-u_YLp/view?usp=sharing)
+dan [dokumen demo](sprint/10_rekaman-demo/README.md). Angka empat kelas
+Sprint 1 tidak langsung dibandingkan dengan lima posisi pada Sprint 2.
