@@ -1,0 +1,18 @@
+$ python models/123450037/sprint2.py --seed 1 --varian G0 --protokol k
+{"folder": "results/123450037/sprint2/G0/seed_1", "val_acc": 0.16666666666666666, "val_macro_f1": 0.10714285714285714, "val_mae": 0.7916666666666666}
+$ python models/123450037/sprint2.py --seed 1 --varian G1 --protokol geser
+{"folder": "results/123450037/sprint2/G1/seed_1", "val_acc": 0.6388888888888888, "val_macro_f1": 0.5944476576055523, "val_mae": 0.3611111111111111}
+$ python models/123450037/sprint2.py --seed 1 --varian A1 --protokol geser --augmentasi
+{"folder": "results/123450037/sprint2/A1/seed_1", "val_acc": 0.6111111111111112, "val_macro_f1": 0.5787878787878789, "val_mae": 0.4166666666666667}
+$ python models/123450037/sprint2.py --seed 1 --varian final
+{"folder": "results/123450037/sprint2/final/seed_1", "val_acc": 0.6388888888888888, "val_macro_f1": 0.5944476576055523, "val_mae": 0.3611111111111111}
+$ python models/123450037/sprint2.py --seed 2 --varian final
+{"folder": "results/123450037/sprint2/final/seed_2", "val_acc": 0.6388888888888888, "val_macro_f1": 0.5851393188854489, "val_mae": 0.4166666666666667}
+$ python models/123450037/sprint2.py --seed 3 --varian final
+{"folder": "results/123450037/sprint2/final/seed_3", "val_acc": 0.6388888888888888, "val_macro_f1": 0.5846491228070174, "val_mae": 0.4444444444444444}
+$ python models/123450037/sprint2.py --seed 1 --varian final --fold G1
+{"folder": "results/123450037/sprint2/final/loo_G1/seed_1", "val_acc": 0.6388888888888888, "val_macro_f1": 0.5944476576055523, "val_mae": 0.3611111111111111}
+$ python models/123450037/sprint2.py --seed 1 --varian final --fold G2
+{"folder": "results/123450037/sprint2/final/loo_G2/seed_1", "val_acc": 0.6666666666666666, "val_macro_f1": 0.6528431372549021, "val_mae": 0.3611111111111111}
+$ python models/123450037/sprint2.py --seed 1 --varian final --fold G3
+{"folder": "results/123450037/sprint2/final/loo_G3/seed_1", "val_acc": 0.6944444444444444, "val_macro_f1": 0.6904438698556346, "val_mae": 0.3611111111111111}

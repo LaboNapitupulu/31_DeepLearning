@@ -1,0 +1,3 @@
+{"folder": "results/baseline_starter/sprint2/final/seed_1", "val_acc": 0.16666666666666666, "val_macro_f1": 0.05714285714285714, "val_mae": 1.4722222222222223}
+{"folder": "results/baseline_starter/sprint2/final/seed_2", "val_acc": 0.16666666666666666, "val_macro_f1": 0.05714285714285714, "val_mae": 1.4722222222222223}
+{"folder": "results/baseline_starter/sprint2/final/seed_3", "val_acc": 0.16666666666666666, "val_macro_f1": 0.05714285714285714, "val_mae": 1.4722222222222223}
