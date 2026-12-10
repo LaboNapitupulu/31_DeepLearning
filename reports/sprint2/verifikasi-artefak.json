@@ -1,0 +1,181 @@
+{
+  "tanggal": "2026-12-09",
+  "data_hash": "cfd5371cd4c236c695005519e263dbed",
+  "hash_acuan": "29e0f18e89b65cbb209ee2dae782784d",
+  "hash_acuan_cocok": false,
+  "n_run_diperiksa": 48,
+  "semua_metrik_cocok_prediksi": true,
+  "n_test": 0,
+  "run": [
+    "results/123450037/sprint2/A1/seed_1/metrics.json",
+    "results/123450037/sprint2/G0/seed_1/metrics.json",
+    "results/123450037/sprint2/G1/seed_1/metrics.json",
+    "results/123450037/sprint2/final/loo_G1/seed_1/metrics.json",
+    "results/123450037/sprint2/final/loo_G2/seed_1/metrics.json",
+    "results/123450037/sprint2/final/loo_G3/seed_1/metrics.json",
+    "results/123450037/sprint2/final/seed_1/metrics.json",
+    "results/123450037/sprint2/final/seed_2/metrics.json",
+    "results/123450037/sprint2/final/seed_3/metrics.json",
+    "results/123450040/sprint2/A1/seed_1/metrics.json",
+    "results/123450040/sprint2/G0/seed_1/metrics.json",
+    "results/123450040/sprint2/G1/seed_1/metrics.json",
+    "results/123450040/sprint2/final/loo_G1/seed_1/metrics.json",
+    "results/123450040/sprint2/final/loo_G2/seed_1/metrics.json",
+    "results/123450040/sprint2/final/loo_G3/seed_1/metrics.json",
+    "results/123450040/sprint2/final/seed_1/metrics.json",
+    "results/123450040/sprint2/final/seed_2/metrics.json",
+    "results/123450040/sprint2/final/seed_3/metrics.json",
+    "results/123450078/sprint2/A1/seed_1/metrics.json",
+    "results/123450078/sprint2/G0/seed_1/metrics.json",
+    "results/123450078/sprint2/G1/seed_1/metrics.json",
+    "results/123450078/sprint2/final/loo_G1/seed_1/metrics.json",
+    "results/123450078/sprint2/final/loo_G2/seed_1/metrics.json",
+    "results/123450078/sprint2/final/loo_G3/seed_1/metrics.json",
+    "results/123450078/sprint2/final/seed_1/metrics.json",
+    "results/123450078/sprint2/final/seed_2/metrics.json",
+    "results/123450078/sprint2/final/seed_3/metrics.json",
+    "results/123450091/sprint2/A1/seed_1/metrics.json",
+    "results/123450091/sprint2/G0/seed_1/metrics.json",
+    "results/123450091/sprint2/G1/seed_1/metrics.json",
+    "results/123450091/sprint2/final/loo_G1/seed_1/metrics.json",
+    "results/123450091/sprint2/final/loo_G2/seed_1/metrics.json",
+    "results/123450091/sprint2/final/loo_G3/seed_1/metrics.json",
+    "results/123450091/sprint2/final/seed_1/metrics.json",
+    "results/123450091/sprint2/final/seed_2/metrics.json",
+    "results/123450091/sprint2/final/seed_3/metrics.json",
+    "results/baseline/sprint2/G0/seed_1/metrics.json",
+    "results/baseline/sprint2/G1/seed_1/metrics.json",
+    "results/baseline/sprint2/HOG/seed_1/metrics.json",
+    "results/baseline/sprint2/final/loo_G1/seed_1/metrics.json",
+    "results/baseline/sprint2/final/loo_G2/seed_1/metrics.json",
+    "results/baseline/sprint2/final/loo_G3/seed_1/metrics.json",
+    "results/baseline/sprint2/final/seed_1/metrics.json",
+    "results/baseline/sprint2/final/seed_2/metrics.json",
+    "results/baseline/sprint2/final/seed_3/metrics.json",
+    "results/baseline_starter/sprint2/final/seed_1/metrics.json",
+    "results/baseline_starter/sprint2/final/seed_2/metrics.json",
+    "results/baseline_starter/sprint2/final/seed_3/metrics.json"
+  ],
+  "sha256_artefak": {
+    "123450037": {
+      "1": {
+        "detail.json": "59d52dd0580d7001c306b31f73cd345710aa0372539f281a7aef5d7ed5110d5f",
+        "indeks_val.npy": "d16956fd68e75a794b9c5bab28bc7d49973597d1d8bc5a5831c0af6ed21041db",
+        "metrics.json": "f69709333324839690c4fe3a1de9b92ab97e645c555c3f3f780bc402f73f6710",
+        "pred_val.npy": "0fde3cb944a1c2729fdbf181d77b29c5b2c537a0585df9d361250599a24d784d"
+      },
+      "2": {
+        "detail.json": "b54872d04f5937cbda598a58ee792ff1e9c545ab8fe3a9e8db58d4b15aafd761",
+        "indeks_val.npy": "d16956fd68e75a794b9c5bab28bc7d49973597d1d8bc5a5831c0af6ed21041db",
+        "metrics.json": "22c62dc416b0fccdfe8fd8beac791c964a6a8e8ff2e1794beedd18b7a2d37dfd",
+        "pred_val.npy": "aab149c1c3f2dffe63f3b3819bbb48b3651b384c18cf66b3725d5f3c0ff55d04"
+      },
+      "3": {
+        "detail.json": "f5508332f5a567490e35aaeda9316bda18bd9d24720db4819b1c0b7e7caae98f",
+        "indeks_val.npy": "d16956fd68e75a794b9c5bab28bc7d49973597d1d8bc5a5831c0af6ed21041db",
+        "metrics.json": "20abf38c06a3049e9ef24c3e3786741c2afbf010c1ab5c37980e381dd71cb868",
+        "pred_val.npy": "4e18495a591700a8867e9dc0d28e2e31b4ecff6b79605c5fd439d67625296007"
+      }
+    },
+    "123450040": {
+      "1": {
+        "detail.json": "cf9dbd123d525ad6ecbad041864e88d7d1a6083082e99f6cafb8fd2dc74c5a2c",
+        "indeks_val.npy": "d16956fd68e75a794b9c5bab28bc7d49973597d1d8bc5a5831c0af6ed21041db",
+        "metrics.json": "6ee7d2d24980b5daa6685c676c3d06b9424ab4f887d5a03657411997a60049fc",
+        "pred_val.npy": "94b787aba3a6cdaf130107392adc9937762a174727e65ca12120fde4a25e5ef0"
+      },
+      "2": {
+        "detail.json": "10b863b8200d4ac444dce42ac7d6427ef1140dcbfb55240761dae6e7d2cf7400",
+        "indeks_val.npy": "d16956fd68e75a794b9c5bab28bc7d49973597d1d8bc5a5831c0af6ed21041db",
+        "metrics.json": "67a85d792bbdcfe4dbab7a0595cd6a806afa7ebd9014774c7dfe46d1843f6665",
+        "pred_val.npy": "48b74abd12d959aa8a07983224074fa007ab1addc1de9e816d7ef6507779f82d"
+      },
+      "3": {
+        "detail.json": "da41f05fc44ea378628b78c110ad3c4fce67992b54fd6e90bd037b103b44b689",
+        "indeks_val.npy": "d16956fd68e75a794b9c5bab28bc7d49973597d1d8bc5a5831c0af6ed21041db",
+        "metrics.json": "9312d7c5a7fe727d2da8dd78147d783aa29d0f97abe0623f54671a71ee1a04b8",
+        "pred_val.npy": "4452d5a01ccebcf2665e7ababb90a8b3008e9715d97136248d6e77f795fa5eac"
+      }
+    },
+    "123450078": {
+      "1": {
+        "detail.json": "2a280c778f74b14d456166321a5fe4954fcb4cf10966d688e91870819b2e24e3",
+        "indeks_val.npy": "d16956fd68e75a794b9c5bab28bc7d49973597d1d8bc5a5831c0af6ed21041db",
+        "metrics.json": "e37f22cd1eb7127f14e11cebcd186c62a37056cd150741d980fa00e00f3d6a89",
+        "pred_val.npy": "72d547bc129361ede915cbfb60e8a730559f44148029665e38debb6bcb8f1fbb"
+      },
+      "2": {
+        "detail.json": "e74fd95cded48a1f6b3a910d54617dbe9449df2f7295bfe6ae599cd18b379fd4",
+        "indeks_val.npy": "d16956fd68e75a794b9c5bab28bc7d49973597d1d8bc5a5831c0af6ed21041db",
+        "metrics.json": "530a0f926414a5f01d410ec4a25cbcc231c734e65487fc6a484bcfc2f7402058",
+        "pred_val.npy": "8f9692ca968c520dff55fe0ba7e18be2d27804d5fb7edc8c1e1d28de7acee4fc"
+      },
+      "3": {
+        "detail.json": "b0723ce05aedd6cf68cbe21b29cacf0ace653996f51ac8a9b34ebe10eff16265",
+        "indeks_val.npy": "d16956fd68e75a794b9c5bab28bc7d49973597d1d8bc5a5831c0af6ed21041db",
+        "metrics.json": "ef23ce6de125bd550a88e66dbf119a7f8295f50847a31f54d2fa68042010e2de",
+        "pred_val.npy": "df5591602f60271a46d408e0936267c42233c29438080875bd6dd2556bb69b92"
+      }
+    },
+    "123450091": {
+      "1": {
+        "detail.json": "ee9dc418eb089caed5e2073260c627d45cf729db3811e8564e551d17f1cb77d8",
+        "indeks_val.npy": "d16956fd68e75a794b9c5bab28bc7d49973597d1d8bc5a5831c0af6ed21041db",
+        "metrics.json": "02aaa96febefa2dbedd375a2e6bbc1362d40525e213d71bf77888119519b5278",
+        "pred_val.npy": "c154e58e065b92e3f210f6e3116daafefc25dc4439972f12a7b371c3dde9add1"
+      },
+      "2": {
+        "detail.json": "e596fe6d476fa5431481ec02da7de4a604a44c353ce1ff342ceb4c4e50c89b89",
+        "indeks_val.npy": "d16956fd68e75a794b9c5bab28bc7d49973597d1d8bc5a5831c0af6ed21041db",
+        "metrics.json": "490a0cae9b5d3f5b6db165cf5106a7c17bad84c65a96f4f6a21996f1794cb5a1",
+        "pred_val.npy": "44b66fd16eb95760337ce80b80940e39a85e2a6f1f942253a154fb20db196d1d"
+      },
+      "3": {
+        "detail.json": "3285eea3fdf8dd5a42d7e295dfd91f2fc0da38a79f800be5831a65eefc3c87d0",
+        "indeks_val.npy": "d16956fd68e75a794b9c5bab28bc7d49973597d1d8bc5a5831c0af6ed21041db",
+        "metrics.json": "0733ac65bdeec14c3997bf33098c08e664dc872151b9ea5c2cc2498a38e702d6",
+        "pred_val.npy": "d61014dfe01fab77221ed512e876b94b6e0b065a1265677c8c85357eda95679f"
+      }
+    },
+    "baseline": {
+      "1": {
+        "detail.json": "44d5fcec65e19afe9532d08585f2a91847ad6b9d6766bce844cc91b007bf5c98",
+        "indeks_val.npy": "d16956fd68e75a794b9c5bab28bc7d49973597d1d8bc5a5831c0af6ed21041db",
+        "metrics.json": "95e1e0000f22bf4dba3d5ff719851f708b8584975f10fbbecf010c79ad86d8a0",
+        "pred_val.npy": "e5c7c90fc1e85b128b2579535e37e58b34bc720fc3fc3557ca31b6155087ba06"
+      },
+      "2": {
+        "detail.json": "d4b4deb18f0f1d7fe6dea584fc6e5bda4457be8cde0a43c94496ba0760cb4839",
+        "indeks_val.npy": "d16956fd68e75a794b9c5bab28bc7d49973597d1d8bc5a5831c0af6ed21041db",
+        "metrics.json": "53a7c4c3248d00ff9e5eec5ab55f151d4df6189f812586659f7b1fd204c5e4e2",
+        "pred_val.npy": "0d9c5b7aaac5edab39526efbc981d836affe41e1bc7a793cd5f4a240a2c20e9d"
+      },
+      "3": {
+        "detail.json": "3d856df0def320dce1d97854517ee8f77b65217768e9c7dba84cb9bc364a81ae",
+        "indeks_val.npy": "d16956fd68e75a794b9c5bab28bc7d49973597d1d8bc5a5831c0af6ed21041db",
+        "metrics.json": "2a28d631a4534690c71b8ae94d67ce8e143f8ee663a532fc32d97a03fa6cec2a",
+        "pred_val.npy": "f7372502a39ce9b1f617b292c3b1ceb2824b059ba3f689ecc139c4a1c4353f72"
+      }
+    },
+    "baseline_starter": {
+      "1": {
+        "detail.json": "c6bab5c52e18d1993f7fe1f03024d28c0fa54be34a62c131ed7f13e02061a311",
+        "indeks_val.npy": "d16956fd68e75a794b9c5bab28bc7d49973597d1d8bc5a5831c0af6ed21041db",
+        "metrics.json": "d64b4ceda0a9ccee34f6adeccc2f96e7557cdb94a376740f0edef94b5463fc61",
+        "pred_val.npy": "651e9561cdf22585474e66e136a07830e9918de11b8c9feea14bc1657ef450d2"
+      },
+      "2": {
+        "detail.json": "de79d472afec320d8762bd4fa93f56b8238403396cd80f7e090311cf531ad6ff",
+        "indeks_val.npy": "d16956fd68e75a794b9c5bab28bc7d49973597d1d8bc5a5831c0af6ed21041db",
+        "metrics.json": "a8132cc0c34518036e8badf714783f273a3a1cbec4c3b56531f659ad6116b0a1",
+        "pred_val.npy": "651e9561cdf22585474e66e136a07830e9918de11b8c9feea14bc1657ef450d2"
+      },
+      "3": {
+        "detail.json": "be3ba658ec603967614772221ab0606d157c93410c5c1a390676193953ec63c7",
+        "indeks_val.npy": "d16956fd68e75a794b9c5bab28bc7d49973597d1d8bc5a5831c0af6ed21041db",
+        "metrics.json": "2cd5a8b441406a4b2c38826a291b890efebcd32bced251a51467f3a65cf20bf6",
+        "pred_val.npy": "651e9561cdf22585474e66e136a07830e9918de11b8c9feea14bc1657ef450d2"
+      }
+    }
+  }
+}

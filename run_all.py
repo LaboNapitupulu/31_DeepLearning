@@ -176,4 +176,8 @@ if __name__ == "__main__":
     for stream in (sys.stdout, sys.stderr):
         if hasattr(stream, "reconfigure"):
             stream.reconfigure(encoding="utf-8", errors="backslashreplace")
-    main()
+    if "data/sprint2/geser/dataset.npz" in baca_json(AKAR / "data/MANIFEST.json")["berkas"]:
+        from src.sprint2_runner import main as main_sprint2
+        main_sprint2()
+    else:
+        main()

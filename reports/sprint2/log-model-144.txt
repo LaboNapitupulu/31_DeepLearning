@@ -1,0 +1,72 @@
+$ python models/123450040/sprint2.py --seed 1 --varian G0 --protokol k
+{"folder": "results/123450040/sprint2/G0/seed_1", "val_acc": 0.08333333333333333, "val_macro_f1": 0.05, "val_mae": 0.8333333333333334}
+$ python models/123450040/sprint2.py --seed 1 --varian G1 --protokol geser
+{"folder": "results/123450040/sprint2/G1/seed_1", "val_acc": 0.3611111111111111, "val_macro_f1": 0.31714285714285717, "val_mae": 1.0555555555555556}
+$ python models/123450040/sprint2.py --seed 1 --varian A1 --protokol geser --augmentasi
+{"folder": "results/123450040/sprint2/A1/seed_1", "val_acc": 0.2777777777777778, "val_macro_f1": 0.2069264069264069, "val_mae": 1.25}
+$ python models/123450040/sprint2.py --seed 1 --varian final
+{"folder": "results/123450040/sprint2/final/seed_1", "val_acc": 0.3611111111111111, "val_macro_f1": 0.31714285714285717, "val_mae": 1.0555555555555556}
+$ python models/123450040/sprint2.py --seed 2 --varian final
+{"folder": "results/123450040/sprint2/final/seed_2", "val_acc": 0.16666666666666666, "val_macro_f1": 0.12136752136752138, "val_mae": 1.0555555555555556}
+$ python models/123450040/sprint2.py --seed 3 --varian final
+{"folder": "results/123450040/sprint2/final/seed_3", "val_acc": 0.2777777777777778, "val_macro_f1": 0.23868131868131873, "val_mae": 1.1111111111111112}
+$ python models/123450040/sprint2.py --seed 1 --varian final --fold G1
+{"folder": "results/123450040/sprint2/final/loo_G1/seed_1", "val_acc": 0.3611111111111111, "val_macro_f1": 0.31714285714285717, "val_mae": 1.0555555555555556}
+$ python models/123450040/sprint2.py --seed 1 --varian final --fold G2
+{"folder": "results/123450040/sprint2/final/loo_G2/seed_1", "val_acc": 0.6666666666666666, "val_macro_f1": 0.6551981351981352, "val_mae": 0.3611111111111111}
+$ python models/123450040/sprint2.py --seed 1 --varian final --fold G3
+{"folder": "results/123450040/sprint2/final/loo_G3/seed_1", "val_acc": 0.5277777777777778, "val_macro_f1": 0.5121794871794872, "val_mae": 0.5277777777777778}
+$ python models/123450091/sprint2.py --seed 1 --varian G0 --protokol k
+{"folder": "results/123450091/sprint2/G0/seed_1", "val_acc": 0.125, "val_macro_f1": 0.05454545454545454, "val_mae": 0.6666666666666666}
+$ python models/123450091/sprint2.py --seed 1 --varian G1 --protokol geser
+{"folder": "results/123450091/sprint2/G1/seed_1", "val_acc": 0.3333333333333333, "val_macro_f1": 0.276344537815126, "val_mae": 0.8888888888888888}
+$ python models/123450091/sprint2.py --seed 1 --varian A1 --protokol geser --augmentasi
+{"folder": "results/123450091/sprint2/A1/seed_1", "val_acc": 0.3333333333333333, "val_macro_f1": 0.26523555264974025, "val_mae": 1.0555555555555556}
+$ python models/123450091/sprint2.py --seed 1 --varian final
+{"folder": "results/123450091/sprint2/final/seed_1", "val_acc": 0.3333333333333333, "val_macro_f1": 0.276344537815126, "val_mae": 0.8888888888888888}
+$ python models/123450091/sprint2.py --seed 2 --varian final
+{"folder": "results/123450091/sprint2/final/seed_2", "val_acc": 0.3888888888888889, "val_macro_f1": 0.3593162393162393, "val_mae": 0.7777777777777778}
+$ python models/123450091/sprint2.py --seed 3 --varian final
+{"folder": "results/123450091/sprint2/final/seed_3", "val_acc": 0.2777777777777778, "val_macro_f1": 0.2043290043290043, "val_mae": 1.0}
+$ python models/123450091/sprint2.py --seed 1 --varian final --fold G1
+{"folder": "results/123450091/sprint2/final/loo_G1/seed_1", "val_acc": 0.3333333333333333, "val_macro_f1": 0.276344537815126, "val_mae": 0.8888888888888888}
+$ python models/123450091/sprint2.py --seed 1 --varian final --fold G2
+{"folder": "results/123450091/sprint2/final/loo_G2/seed_1", "val_acc": 0.5, "val_macro_f1": 0.43468379446640315, "val_mae": 0.5277777777777778}
+$ python models/123450091/sprint2.py --seed 1 --varian final --fold G3
+{"folder": "results/123450091/sprint2/final/loo_G3/seed_1", "val_acc": 0.5555555555555556, "val_macro_f1": 0.4912265512265511, "val_mae": 0.3888888888888889}
+$ python models/123450078/sprint2.py --seed 1 --varian G0 --protokol k
+{"folder": "results/123450078/sprint2/G0/seed_1", "val_acc": 0.25, "val_macro_f1": 0.15, "val_mae": 0.9166666666666666}
+$ python models/123450078/sprint2.py --seed 1 --varian G1 --protokol geser
+{"folder": "results/123450078/sprint2/G1/seed_1", "val_acc": 0.2777777777777778, "val_macro_f1": 0.22213225371120107, "val_mae": 0.7222222222222222}
+$ python models/123450078/sprint2.py --seed 1 --varian A1 --protokol geser --augmentasi
+{"folder": "results/123450078/sprint2/A1/seed_1", "val_acc": 0.19444444444444445, "val_macro_f1": 0.154, "val_mae": 0.8888888888888888}
+$ python models/123450078/sprint2.py --seed 1 --varian final
+{"folder": "results/123450078/sprint2/final/seed_1", "val_acc": 0.2777777777777778, "val_macro_f1": 0.22213225371120107, "val_mae": 0.7222222222222222}
+$ python models/123450078/sprint2.py --seed 2 --varian final
+{"folder": "results/123450078/sprint2/final/seed_2", "val_acc": 0.25, "val_macro_f1": 0.19166666666666665, "val_mae": 0.8888888888888888}
+$ python models/123450078/sprint2.py --seed 3 --varian final
+{"folder": "results/123450078/sprint2/final/seed_3", "val_acc": 0.2222222222222222, "val_macro_f1": 0.17423273657289004, "val_mae": 0.8611111111111112}
+$ python models/123450078/sprint2.py --seed 1 --varian final --fold G1
+{"folder": "results/123450078/sprint2/final/loo_G1/seed_1", "val_acc": 0.2777777777777778, "val_macro_f1": 0.22213225371120107, "val_mae": 0.7222222222222222}
+$ python models/123450078/sprint2.py --seed 1 --varian final --fold G2
+{"folder": "results/123450078/sprint2/final/loo_G2/seed_1", "val_acc": 0.25, "val_macro_f1": 0.2060606060606061, "val_mae": 1.1111111111111112}
+$ python models/123450078/sprint2.py --seed 1 --varian final --fold G3
+{"folder": "results/123450078/sprint2/final/loo_G3/seed_1", "val_acc": 0.4166666666666667, "val_macro_f1": 0.36970839617898443, "val_mae": 0.8333333333333334}
+$ python -m src.pembanding.sprint2 --seed 1 --varian G0 --protokol k
+{"folder": "results/baseline/sprint2/G0/seed_1", "val_acc": 0.16666666666666666, "val_macro_f1": 0.10695187165775402, "val_mae": 0.9166666666666666}
+$ python -m src.pembanding.sprint2 --seed 1 --varian G1 --protokol geser
+{"folder": "results/baseline/sprint2/G1/seed_1", "val_acc": 0.5833333333333334, "val_macro_f1": 0.5935785953177258, "val_mae": 0.6944444444444444}
+$ python -m src.pembanding.sprint2 --seed 1 --varian HOG --protokol geser --fitur hog
+{"folder": "results/baseline/sprint2/HOG/seed_1", "val_acc": 0.5, "val_macro_f1": 0.4894294111685416, "val_mae": 0.7777777777777778}
+$ python -m src.pembanding.sprint2 --seed 1 --varian final
+{"folder": "results/baseline/sprint2/final/seed_1", "val_acc": 0.5833333333333334, "val_macro_f1": 0.5935785953177258, "val_mae": 0.6944444444444444}
+$ python -m src.pembanding.sprint2 --seed 2 --varian final
+{"folder": "results/baseline/sprint2/final/seed_2", "val_acc": 0.4166666666666667, "val_macro_f1": 0.409053613053613, "val_mae": 0.8333333333333334}
+$ python -m src.pembanding.sprint2 --seed 3 --varian final
+{"folder": "results/baseline/sprint2/final/seed_3", "val_acc": 0.5, "val_macro_f1": 0.4921378138769443, "val_mae": 0.7777777777777778}
+$ python -m src.pembanding.sprint2 --seed 1 --varian final --fold G1
+{"folder": "results/baseline/sprint2/final/loo_G1/seed_1", "val_acc": 0.5833333333333334, "val_macro_f1": 0.5935785953177258, "val_mae": 0.6944444444444444}
+$ python -m src.pembanding.sprint2 --seed 1 --varian final --fold G2
+{"folder": "results/baseline/sprint2/final/loo_G2/seed_1", "val_acc": 0.6944444444444444, "val_macro_f1": 0.6885994397759104, "val_mae": 0.2777777777777778}
+$ python -m src.pembanding.sprint2 --seed 1 --varian final --fold G3
+{"folder": "results/baseline/sprint2/final/loo_G3/seed_1", "val_acc": 0.5555555555555556, "val_macro_f1": 0.5443939393939393, "val_mae": 0.5833333333333334}
