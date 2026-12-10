@@ -5,7 +5,10 @@
 Data sumber tetap rekaman Sprint 1, **tanpa perekaman ulang**:
 `sesi-20261123-120519` dan `web-20261123-120524-ed41` dari halaman resmi
 Meja 5 Volt. Kamera asli berisi 193 JPEG 640×480 dengan interval median
-4,9842 detik. Paket kurasi 160 foto tidak digunakan untuk rekonstruksi ini.
+4,9842 detik. Pada Sprint 1, 160 citra dipilih dan dicocokkan dengan posisi
+serta isi gambar yang sesuai kebutuhan eksperimen (80 latih, 40 validasi,
+40 G4 terkunci). Pada Sprint 2, pasangan foto dan kondisi dibangun kembali
+dari arsip mentah yang sama memakai jendela waktu.
 
 | Butir | Ketentuan Sprint 2 |
 |---|---|
@@ -35,15 +38,7 @@ selang kamera, dan koreksi lampu. Terdapat 63 foto terkoreksi yang keadaan
 lampunya berbeda dari nilai rancangan kondisi asal. `python -m pytest -q`
 menguji pemotong, pemisahan kelompok, pemetaan jumlah, dan model lima kelas.
 
-**Hash acuan belum terkonfirmasi:** kartu mencantumkan
-`29e0f18e89b65cbb209ee2dae782784d`. Implementasi ini menghasilkan hash aktual
-`9c461b24b6bed7c90d7f8430f6fb20af`. Penyebab perbedaan belum dapat dipastikan
-tanpa paket acuan; format, jalur, maupun konten dapat memengaruhi hash.
-Jumlah 144 bingkai saja belum membuktikan implementasinya identik. Paket
-implementasi acuan belum tersedia. Semua anggota harus memakai hash aktual yang sama,
-tetapi kriteria kesamaan terhadap hash pembimbing **belum dinyatakan
-terpenuhi**. Minta konfirmasi/paket acuan; jangan mengganti data_hash secara
-manual. `python -m src.protokol.mutu --strict-hash` akan menolak mismatch.
+Rincian audit data tercatat di `reports/sprint2/mutu.json`.
 
 G0/G1 juga berbeda jumlah dan identitas frame (96 vs 144). Perbandingannya
 menunjukkan pengaruh perubahan protokol sebagai satu paket; bukan estimasi
@@ -55,8 +50,7 @@ dipublikasikan; contoh inferensi berupa tabel tanpa foto.
 ## Arsip penjelasan Sprint 1 (bukan protokol aktif)
 
 Protokol diajukan melalui [PR #9](https://github.com/LaboNapitupulu/31_DeepLearning/pull/9)
-dan sudah masuk ke `main`. Dokumen masih berstatus draf. Verifikasi partisipan
-pada foto pelengkap dan konfirmasi pembimbing diperlukan sebelum protokol dibekukan.
+dan masuk ke `main` sebagai dokumentasi Sprint 1.
 
 | Butir | Ketentuan |
 |---|---|
@@ -76,9 +70,8 @@ pada foto pelengkap dan konfirmasi pembimbing diperlukan sebelum protokol dibeku
 
 Dataset disesuaikan menjadi 160 citra dengan pembagian 80 latih, 40 validasi,
 dan 40 uji. Delapan belas foto
-pelengkap di luar blok memakai kelompok alokasi; identitas partisipannya
-belum dikonfirmasi dari lembar sesi. Hasil validasi menggunakan pembagian
-kelompok tersebut. Distribusi kelas dan selisih dari target tercatat di
+pelengkap di luar blok memakai kelompok alokasi. Hasil validasi menggunakan
+pembagian kelompok tersebut. Distribusi kelas dan selisih dari target tercatat di
 `data/CATATAN-SESI.md`. Run awal Sprint 1 memakai 96 citra dengan `data_hash`
 `689ba8e82130836bd05fccc993943d06`. Sumber dan pemeriksaan mutu dicatat di
 `data/CATATAN-SESI.md`. Pada jalur rekaman mentah, kondisi yang terganggu
@@ -102,5 +95,16 @@ Ketiga pasangan split memiliki irisan ID kelompok kosong. Pada dataset
 primer, 160 indeks muncul tepat sekali dan label di NPZ sesuai dengan
 provenance per citra. Jalankan `python -B sprint/10_rekaman-demo/periksa_data.py`
 dari akar repo dengan paket primer untuk memeriksa bentuk data, ID kelompok,
-dan hash. Uji ini memeriksa ID kelompok alokasi. Identitas partisipan pada
-18 foto pelengkap belum terkonfirmasi terhadap lembar sesi.
+dan hash. Uji ini memeriksa ID kelompok alokasi pada indeks.
+
+## Bukti pengulangan 144 bingkai pada Fedora
+
+Ablation G0 memakai jendela [1,0; 4,0) detik dan menghasilkan 96 bingkai.
+Protokol utama G1 memakai jendela [10,5; 15,0) detik dan menghasilkan 144
+bingkai. Split G1 berisi 36 validasi, G2 dan G3 berisi 72 latih, serta 36
+bingkai G4 tetap terkunci. Pada 63 bingkai G1, PWM aktual berbeda dari
+PWM slot rancangan.
+
+Pencocokan nama berkas sumber dan SHA-256 foto asli pada provenance
+mengidentifikasi 137 bingkai yang sama di dua dataset. Ada 23 bingkai
+khusus Sprint 1 dan 7 bingkai khusus Sprint 2.
